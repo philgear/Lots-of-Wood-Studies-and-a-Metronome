@@ -1,0 +1,6 @@
+{
+  "name": "The Carpenter's Metronome",
+  "description": "An instructional and zen metronome with real-time audio and carpentry texture styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
